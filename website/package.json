@@ -19,7 +19,7 @@
     "bootstrap": "^5.3.8",
     "leaflet": "^1.9.4",
     "tiny-emitter": "^2.1.0",
-    "vue": "^3.5.44",
+    "vue": "^3.5.46",
     "vue-i18n": "^11.4.16",
     "vue-loading-overlay": "^6.0.6",
     "vue-router": "^5.4.0",

@@ -16,7 +16,7 @@
   "license": "ISC",
   "dependencies": {
     "@microsoft/applicationinsights-web": "^3.4.5",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "leaflet": "^1.9.4",
     "tiny-emitter": "^2.1.0",
     "vue": "^3.5.44",
